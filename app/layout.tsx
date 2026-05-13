@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 import { AuthProvider } from "./components/AuthProvider";
 import UserMenu from "./components/UserMenu";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Random Prediction Game",
@@ -34,6 +35,7 @@ export default function RootLayout({
           </nav>
           {children}
         </AuthProvider>
+        <Analytics />
       </body>
     </html>
   );
